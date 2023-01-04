@@ -1,5 +1,3 @@
-# Buttons
-
 ### Filled
 ![Variant=Filled](https://user-images.githubusercontent.com/60909484/210664334-7c42a7b6-821f-4263-94b6-5bc7a2dd7ab5.png)
 
