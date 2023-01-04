@@ -4,4 +4,4 @@
 * Checkbox
 * Radio
 * Input
-* Chip
+* [Chips](https://github.com/TinsellyCone/component-library/wiki/Chips)
